@@ -1,6 +1,6 @@
 # MIME Type Lookup API - Dart/Flutter Client
 
-MIME Type Lookup matches file extensions to MIME types, categories, and default character encodings, or returns matching extensions for any media type. Paid plans add gzip compressibility flags, the registry that defines each type (IANA, Apache or nginx), and every extension sharing that type.
+MIME Type Lookup matches file extensions to MIME types, categories, and default character encodings, or returns matching extensions for any media type. Paid plans add gzip compressibility flags, the registry that defines each type (IANA, Apache or nginx), every extension sharing that type, and whether IANA lists the type as registered, deprecated or obsolete.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_mimetypelookup.svg)](https://pub.dev/packages/apiverve_mimetypelookup)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_mimetypelookup: ^1.2.7
+  apiverve_mimetypelookup: ^1.2.8
 ```
 
 Then run:
