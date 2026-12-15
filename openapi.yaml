@@ -5,7 +5,8 @@ info:
     MIME Type Lookup matches file extensions to MIME types, categories, and
     default character encodings, or returns matching extensions for any media
     type. Paid plans add gzip compressibility flags, the registry that defines
-    each type (IANA, Apache or nginx), and every extension sharing that type.
+    each type (IANA, Apache or nginx), every extension sharing that type, and
+    whether IANA lists the type as registered, deprecated or obsolete.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support

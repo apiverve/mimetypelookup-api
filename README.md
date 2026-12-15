@@ -1,6 +1,6 @@
 # [MIME Type Lookup API](https://apiverve.com/marketplace/mimetypelookup?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-MIME Type Lookup matches file extensions to MIME types, categories, and default character encodings, or returns matching extensions for any media type. Paid plans add gzip compressibility flags, the registry that defines each type (IANA, Apache or nginx), and every extension sharing that type.
+MIME Type Lookup matches file extensions to MIME types, categories, and default character encodings, or returns matching extensions for any media type. Paid plans add gzip compressibility flags, the registry that defines each type (IANA, Apache or nginx), every extension sharing that type, and whether IANA lists the type as registered, deprecated or obsolete.
 
 The MIME Type Lookup API provides a simple, reliable way to integrate mime type lookup functionality into your applications. Built for developers who need production-ready mime type lookup capabilities without the complexity of building from scratch.
 
